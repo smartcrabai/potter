@@ -1,5 +1,7 @@
 # potter
 
+> This repository is archived and no longer maintained. Released binaries and `brew install smartcrabai/tap/potter` still work.
+
 The name potter means "a person who makes objects from clay." It is a headless, AI-friendly 3D creation tool that aims to be a Blender alternative.
 
 - [Specification](docs/spec.md)
